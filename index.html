@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraModern | Premium International Furniture</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-animation"></div>
+
+    <header>
+        <div class="header-left">
+            <div class="logo">AuraModern</div>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Mebellarni qidirish..." oninput="handleSearch()">
+        </div>
+
+        <div class="header-right">
+            <select id="langSelect" onchange="changeLanguage()">
+                <option value="uz">O'zbekcha</option>
+                <option value="ru">Русский</option>
+                <option value="en">English</option>
+                <option value="zh">中文</option>
+            </select>
+            <button class="auth-btn" id="authBtn" onclick="alert('Registration / Login modal')">Kirish</button>
+        </div>
+    </header>
+
+    <div class="category-nav">
+        <button class="nav-btn active" data-cat="all" onclick="filterCategory('all')">Barchasi</button>
+        <button class="nav-btn" data-cat="divan" onclick="filterCategory('divan')">Divanlar</button>
+        <button class="nav-btn" data-cat="stul" onclick="filterCategory('stul')">Stullar & Kreslolar</button>
+        <button class="nav-btn" data-cat="shkaf" onclick="filterCategory('shkaf')">Shkaflar & Komodlar</button>
+        <button class="nav-btn" data-cat="oshxona" onclick="filterCategory('oshxona')">Oshxona jihozlari</button>
+        <button class="nav-btn" data-cat="yoruglik" onclick="filterCategory('yoruglik')">Yoritish jihozlari</button>
+        <button class="nav-btn" data-cat="dekor" onclick="filterCategory('dekor')">Uy dekoratsiyasi</button>
+    </div>
+
+    <section class="hero">
+        <h1 id="heroTitle">Premium Uy Jihozlari</h1>
+        <p id="heroDesc">Sizning uyingiz uchun maxsus yaratilgan interyer san'ati. Biz bilan mukammallikni his eting.</p>
+    </section>
+
+    <main class="products-container" id="productsGrid">
+        </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>AuraModern Ltd.</h3>
+                <p>📍 <span id="fLoc">Toshkent shahri, Amir Temur ko'chasi, 105-uy</span></p>
+                <p>📞 +998 (90) 123-45-67</p>
+                <p>📧 info@auramodern.uz</p>
+            </div>
+            <div class="footer-links">
+                <h4 id="fHoursTitle">Ish vaqti</h4>
+                <p id="fHours">Har kuni: 09:00 - 21:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 AuraModern. <span id="fRights">Barcha huquqlar himoyalangan.</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
